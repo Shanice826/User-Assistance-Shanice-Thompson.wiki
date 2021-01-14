@@ -8,3 +8,5 @@ Here is my documentation.
 
 
 !["A stack of books."](https://github.com/Shanice826/User-Assistance-Shanice-Thompson/blob/main/Clipart%20of%20Books.png)
+
+[If you have any questions, comments or concerns please click this hyperlink.](mailto:shanicethompson827@gmail.com)
